@@ -8,7 +8,7 @@ Building intelligent applications, exploring AI systems,
 and turning ideas into practical software.
 
 [![GitHub](https://img.shields.io/badge/GitHub-oawoyinka-181717?style=for-the-badge&logo=github)](https://github.com/oawoyinka)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/awoyinkajames)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/awoyinkajames)
 
 </div>
 
