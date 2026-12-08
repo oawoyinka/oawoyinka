@@ -107,7 +107,7 @@ I'm always interested in connecting with developers,
 AI engineers, builders, and people working on interesting ideas.
 
 - GitHub: [@oawoyinka](https://github.com/oawoyinka)
-- LinkedIn: [Connect with me](https://www.linkedin.com/awoyinkajames)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/awoyinkajames)
 
 ---
 
